@@ -11,28 +11,28 @@ Creator & Maintainer @ NAF Studio
 <!-- START_SECTION:stack -->
 | Category | Technologies | Proficiency | Status | Percentage |
 | :--- | :--- | :--- | :--- | :---: |
-| **Languages** | C | Intermediate | Deepening | 13.8% |
-|  | C++ | Intermediate | Deepening | 7.5% |
-|  | Java | Beginner | Learning | 20.8% |
-|  | Python | Intermediate | Deepening | 4.0% |
-|  | JavaScript | Beginner | Learning | 1.7% |
-|  | TypeScript | - | Planned | 34.6% |
-| **Frontend** | HTML | Intermediate | Deepening | 7.1% |
-|  | CSS | Beginner | Learning | 1.8% |
+| **Languages** | C | Intermediate | Deepening | 11.4% |
+|  | C++ | Intermediate | Deepening | 6.2% |
+|  | Java | Beginner | Learning | 17.2% |
+|  | Python | Intermediate | Deepening | 3.3% |
+|  | JavaScript | Beginner | Learning | 1.4% |
+|  | TypeScript | - | Planned | 33.8% |
+| **Frontend** | HTML | Intermediate | Deepening | 5.9% |
+|  | CSS | Beginner | Learning | 1.5% |
 | **Backend** | Spring Boot | Beginner | Learning | - |
 | **Databases** | - | Beginner | Learning | - |
 | **DevOps** | Linux | Intermediate | Deepening | - |
 |  | Git | Intermediate | - | - |
 |  | GitHub | Intermediate | - | - |
-|  | Docker | Beginner | Learning | 0.1% |
+|  | Docker | Beginner | Learning | 0.0% |
 |  | Kubernetes | - | Planned | - |
 | **Build Tools** | GNU Make | Intermediate | - | 0.2% |
 |  | CMake | Intermediate | - | - |
 |  | Maven | Beginner | Learning | - |
 |  | Gradle | - | Planned | - |
-| **Research** | LaTeX | Beginner | Learning | 5.8% |
+| **Research** | LaTeX | Beginner | Learning | 13.9% |
 
-<sub>*Automated synchronization via custom GitHub Actions workflow (Last updated: 2026-12-14 13:07 UTC)*</sub>
+<sub>*Automated synchronization via custom GitHub Actions workflow (Last updated: 2026-12-15 18:56 UTC)*</sub>
 <!-- END_SECTION:stack -->
 
 ---
@@ -42,11 +42,11 @@ Creator & Maintainer @ NAF Studio
 <!-- START_SECTION:stats -->
 | Activity | Value | Community | Value |
 | :--- | :---: | :--- | :---: |
-| Commits | 2,448 | Contributors | 15 |
+| Commits | 2,470 | Contributors | 15 |
 | Pull requests opened | 84 | Public repositories | 16 |
-| Pull requests reviewed | 26 | Private repositories | 13 |
+| Pull requests reviewed | 26 | Private repositories | 14 |
 | Issues opened | 54 | Community stars | 2 |
 | Issue comments | 58 | Community forks | 2 |
 
-<sub>*Automated synchronization via custom GitHub Actions workflow (Last updated: 2026-12-14 13:07 UTC)*</sub>
+<sub>*Automated synchronization via custom GitHub Actions workflow (Last updated: 2026-12-15 18:56 UTC)*</sub>
 <!-- END_SECTION:stats -->
