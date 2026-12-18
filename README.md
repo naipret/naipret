@@ -11,13 +11,13 @@ Creator & Maintainer @ NAF Studio
 <!-- START_SECTION:stack -->
 | Category | Technologies | Proficiency | Status | Percentage |
 | :--- | :--- | :--- | :--- | :---: |
-| **Languages** | C | Intermediate | Deepening | 10.8% |
-|  | C++ | Intermediate | Deepening | 5.9% |
-|  | Java | Beginner | Learning | 16.4% |
-|  | Python | Intermediate | Deepening | 3.2% |
+| **Languages** | C | Intermediate | Deepening | 10.5% |
+|  | C++ | Intermediate | Deepening | 5.7% |
+|  | Java | Beginner | Learning | 15.8% |
+|  | Python | Intermediate | Deepening | 3.1% |
 |  | JavaScript | Beginner | Learning | 1.3% |
-|  | TypeScript | - | Planned | 37.0% |
-| **Frontend** | HTML | Intermediate | Deepening | 5.6% |
+|  | TypeScript | - | Planned | 39.2% |
+| **Frontend** | HTML | Intermediate | Deepening | 5.4% |
 |  | CSS | Beginner | Learning | 1.4% |
 | **Backend** | Spring Boot | Beginner | Learning | - |
 | **Databases** | - | Beginner | Learning | - |
@@ -30,9 +30,9 @@ Creator & Maintainer @ NAF Studio
 |  | CMake | Intermediate | - | - |
 |  | Maven | Beginner | Learning | - |
 |  | Gradle | - | Planned | - |
-| **Research** | LaTeX | Beginner | Learning | 13.2% |
+| **Research** | LaTeX | Beginner | Learning | 12.8% |
 
-<sub>*Automated synchronization via custom GitHub Actions workflow (Last updated: 2026-12-17 05:06 UTC)*</sub>
+<sub>*Automated synchronization via custom GitHub Actions workflow (Last updated: 2026-12-18 04:33 UTC)*</sub>
 <!-- END_SECTION:stack -->
 
 ---
@@ -42,11 +42,11 @@ Creator & Maintainer @ NAF Studio
 <!-- START_SECTION:stats -->
 | Activity | Value | Community | Value |
 | :--- | :---: | :--- | :---: |
-| Commits | 2,490 | Contributors | 15 |
+| Commits | 2,504 | Contributors | 15 |
 | Pull requests opened | 84 | Public repositories | 16 |
 | Pull requests reviewed | 26 | Private repositories | 14 |
 | Issues opened | 54 | Community stars | 2 |
 | Issue comments | 58 | Community forks | 2 |
 
-<sub>*Automated synchronization via custom GitHub Actions workflow (Last updated: 2026-12-17 05:06 UTC)*</sub>
+<sub>*Automated synchronization via custom GitHub Actions workflow (Last updated: 2026-12-18 04:33 UTC)*</sub>
 <!-- END_SECTION:stats -->
